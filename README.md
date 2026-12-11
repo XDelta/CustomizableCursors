@@ -1,8 +1,11 @@
-# ExampleMod
+# CustomizableCursors
 
 A [ResoniteModLoader](https://github.com/resonite-modding-group/ResoniteModLoader) mod for [Resonite](https://resonite.com/) that allows replacing cursor images with custom images.
 
 ## Screenshots
+<img width="246" height="188" alt="image" src="https://github.com/user-attachments/assets/838bac99-0893-4885-a948-f4954c72a2d0" />
+<img width="233" height="158" alt="image" src="https://github.com/user-attachments/assets/a4195806-abcd-4ceb-b3b4-eec1f7daa561" />
+<img width="188" height="196" alt="image" src="https://github.com/user-attachments/assets/b7ac66a8-4c43-41ee-af7a-b1a6eb7ae06f" />
 
 ## Installation
 1. Install [ResoniteModLoader](https://github.com/resonite-modding-group/ResoniteModLoader).
