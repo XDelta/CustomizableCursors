@@ -21,13 +21,9 @@
 	</ItemDefinitionGroup>
 	
 	<ItemGroup>
-		<PackageReference Include="ResoniteModLoader" Version="5.0.2" />
-		<PackageReference Include="Lib.Harmony" Version="2.4.3" />
+		<PackageReference Include="ResoniteModLoader" Version="5.0.5" />
+		<PackageReference Include="Lib.Harmony" Version="3.0.0-rc.9" />
 		<Reference Include="FrooxEngine" HintPath="$(ResonitePath)FrooxEngine.dll" />
-	</ItemGroup>
-
-	<ItemGroup>
-		<EmbeddedResource Include="Locale\*.json" />
 	</ItemGroup>
 
 	<Target Name="PostBuild" AfterTargets="PostBuildEvent" Condition="'$(CopyToMods)'=='true'">
